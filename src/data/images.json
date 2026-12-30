@@ -1,0 +1,291 @@
+{
+ "hero-sanctuary": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "color": "#1d1a17",
+  "credit": "Vaastava brand artwork"
+ },
+ "hero-residence": {
+  "w": 2600,
+  "h": 1717,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#655644",
+  "credit": "https://unsplash.com/photos/hmlP-v0vJ5o"
+ },
+ "veranda": {
+  "w": 2600,
+  "h": 1733,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#8d8461",
+  "credit": "https://unsplash.com/photos/pm3vGgDnb3o"
+ },
+ "living-window": {
+  "w": 2600,
+  "h": 1625,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#7a766c",
+  "credit": "https://unsplash.com/photos/vIbxvHj9m9g"
+ },
+ "living-view": {
+  "w": 2600,
+  "h": 3696,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#9a9692",
+  "credit": "https://unsplash.com/photos/aDtv0uDomA0"
+ },
+ "office-loft": {
+  "w": 2600,
+  "h": 1736,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#5c5c57",
+  "credit": "https://unsplash.com/photos/eHD8Y1Znfpk"
+ },
+ "warm-room": {
+  "w": 2600,
+  "h": 3900,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#a27c4f",
+  "credit": "https://unsplash.com/photos/6fA3wftnmGc"
+ },
+ "office-glass": {
+  "w": 2600,
+  "h": 3760,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#a89280",
+  "credit": "https://unsplash.com/photos/B74lBYC3PXI"
+ },
+ "warehouse": {
+  "w": 2600,
+  "h": 1734,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#a49f98",
+  "credit": "https://unsplash.com/photos/NADTQRbS0s4"
+ },
+ "jali-interior": {
+  "w": 2600,
+  "h": 1462,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#978d82",
+  "credit": "https://unsplash.com/photos/91-cEibWbvk"
+ },
+ "brick-jali": {
+  "w": 2600,
+  "h": 1463,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#7f6a60",
+  "credit": "https://unsplash.com/photos/yJlnlQ3Qm7k"
+ },
+ "stair": {
+  "w": 2600,
+  "h": 3900,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#655943",
+  "credit": "https://unsplash.com/photos/eWf6dPr2cAg"
+ },
+ "courtyard": {
+  "w": 2600,
+  "h": 3900,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#393125",
+  "credit": "https://unsplash.com/photos/ieCLoYNmhvY"
+ },
+ "light-wall": {
+  "w": 2600,
+  "h": 1737,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#4e483e",
+  "credit": "https://unsplash.com/photos/ADMBRR2RKu4"
+ },
+ "concrete-light": {
+  "w": 2600,
+  "h": 1733,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#a4a4a5",
+  "credit": "https://unsplash.com/photos/PrZw3_3xUxI"
+ },
+ "factory-exterior": {
+  "w": 2600,
+  "h": 1699,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#718896",
+  "credit": "https://unsplash.com/photos/RUzB3yHxM3E"
+ },
+ "factory-facade": {
+  "w": 2600,
+  "h": 1722,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#719194",
+  "credit": "https://unsplash.com/photos/PEuJ_3K9dxY"
+ },
+ "commercial": {
+  "w": 2600,
+  "h": 1462,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#5f6560",
+  "credit": "https://unsplash.com/photos/fhD2TTSWfG0"
+ },
+ "consultant-bandhgala": {
+  "w": 1051,
+  "h": 701,
+  "widths": [
+   640,
+   1051
+  ],
+  "color": "#857d5f",
+  "credit": "vaastava.com"
+ },
+ "consultant-kurta": {
+  "w": 1051,
+  "h": 701,
+  "widths": [
+   640,
+   1051
+  ],
+  "color": "#6f5e3e",
+  "credit": "vaastava.com"
+ },
+ "consultant-blazer": {
+  "w": 2560,
+  "h": 1716,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "color": "#535c59",
+  "credit": "vaastava.com"
+ },
+ "consultant-walk": {
+  "w": 999,
+  "h": 691,
+  "widths": [
+   640,
+   999
+  ],
+  "color": "#69645c",
+  "credit": "vaastava.com"
+ },
+ "consultant-speaking": {
+  "w": 1051,
+  "h": 701,
+  "widths": [
+   640,
+   1051
+  ],
+  "color": "#7f7b5d",
+  "credit": "vaastava.com"
+ },
+ "consult-portal": {
+  "w": 1672,
+  "h": 941,
+  "widths": [
+   640,
+   1080,
+   1672
+  ],
+  "color": "#724543",
+  "credit": "Vaastava brand artwork"
+ },
+ "paths-dusk": {
+  "w": 1746,
+  "h": 901,
+  "widths": [
+   640,
+   1080,
+   1746
+  ],
+  "color": "#97605f",
+  "credit": "Vaastava brand artwork"
+ }
+}
