@@ -46,8 +46,9 @@ export function Consultant() {
           <h2 id="consultant-title" className="sr-only">
             About {consultant.name}
           </h2>
-          <p aria-hidden data-reveal="words" className="t-mega mt-8 text-champagne">
-            Ravi Kushal <br />
+          <p aria-hidden data-reveal="words" className="t-mega mt-8 max-w-full text-center text-champagne text-[clamp(2.6rem,6.2vw,6.25rem)] leading-[1.08] tracking-[-0.02em] [overflow-wrap:anywhere]">
+            Ravi <br />
+            Kushal <br />
             <em className="text-ivory">Garagandor</em>
           </p>
 

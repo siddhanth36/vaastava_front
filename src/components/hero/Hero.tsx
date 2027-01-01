@@ -169,7 +169,7 @@ export function Hero() {
       {/* Expert identity — upper right */}
       <p data-hero-in className="absolute right-[var(--gutter)] top-[calc(var(--nav-h)+1rem)] max-w-[min(15rem,45vw)] border-l border-saffron pl-3 text-left [text-shadow:0_1px_12px_rgba(0,0,0,.6)] sm:pl-4 lg:top-[calc(var(--nav-h)+2rem)] lg:max-w-[18rem]">
         <span className="block font-serif text-[clamp(0.68rem,0.62rem+0.25vw,0.8rem)] tracking-[0.08em] text-ivory/90 lg:text-champagne">Guided by</span>{" "}
-        <span className="mt-1 block whitespace-nowrap text-[clamp(1rem,0.85rem+0.7vw,1.45rem)] font-semibold leading-tight tracking-[0.01em]">Ravi Kushal,</span>{" "}
+        <span className="mt-1 block whitespace-nowrap text-[clamp(1rem,0.85rem+0.7vw,1.45rem)] font-semibold leading-tight tracking-[0.01em]"><span className="block">Ravi</span> <span className="block">Kushal</span> <span className="block">Garagandor,</span></span>{" "}
         <span className="block text-[clamp(0.75rem,0.7rem+0.2vw,0.9rem)] leading-snug text-ivory/80">Mahavastu Acharya.</span>
       </p>
 

@@ -131,7 +131,7 @@ export function Footer() {
         </div>
       </div>
 
-      <p data-foot-word aria-hidden className="select-none overflow-hidden whitespace-nowrap px-[2vw] pb-[1vw] text-center font-serif text-[23.5vw] leading-[0.78] tracking-[-0.04em] text-champagne/15">
+      <p data-foot-word aria-hidden className="select-none overflow-hidden whitespace-nowrap px-[2vw] pb-[3vw] pt-[4vw] text-center font-serif text-[21vw] leading-[0.95] tracking-[-0.04em] text-champagne/15">
         {"Vaastava".split("").map((c, i) => (
           <span key={i} data-foot-letter className="inline-block">
             {c}
