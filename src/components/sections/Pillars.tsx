@@ -134,19 +134,22 @@ const paths = [
   {
     key: "numerology",
     no: "01",
-    realm: "Number",
-    title: "Numerology",
-    copy: "Names, numbers and detailed chart reports, rooted in a family lineage of practice.",
-    cta: "Discover your numbers",
+    realm: "Numerology",
+    title: "Discover Your Numbers",
+    copy: ["Understand the significance of your birth date and name through personalised numerology analysis. Explore your personal numbers, strengths, opportunities and life patterns."],
+    cta: "Explore Numerology",
     to: "/general-consultation",
     Emblem: NumerologyEmblem,
   },
   {
     key: "vastu",
     no: "02",
-    realm: "Space",
-    title: "Vastu",
-    copy: "Mahavastu for homes, workplaces and factories — balance the energy of your space, often without demolition.",
+    realm: "Vastu",
+    title: "Transform Your Spaces",
+    copy: [
+      "Discover how the planning, directions and energy patterns of your surroundings relate to everyday living and working environments.",
+      "Personalised Vastu analysis and practical guidance for homes, workspaces, commercial properties and industries, with a focus on non-demolition solutions.",
+    ],
     cta: "Explore Vastu",
     to: "/book",
     Emblem: VastuEmblem,
@@ -154,10 +157,10 @@ const paths = [
   {
     key: "guidance",
     no: "03",
-    realm: "Self",
-    title: "Spiritual Guidance",
-    copy: "Personal guidance for career, marriage, health and the questions life brings.",
-    cta: "Seek guidance",
+    realm: "Spiritual Guidance",
+    title: "Find Clarity Within",
+    copy: ["Explore meaningful guidance inspired by spiritual wisdom and reflective practices to understand life's challenges, relationships, personal development and important decisions."],
+    cta: "Explore Spiritual Guidance",
     to: "/general-consultation",
     Emblem: GuidanceEmblem,
   },
@@ -254,12 +257,12 @@ export function Pillars() {
         <div className="grid gap-8 md:grid-cols-12 md:items-end">
           <div className="md:col-span-8">
             <Label>What we offer</Label>
-            <h2 id="pillars-title" data-reveal="words" className="t-h2 mt-6 max-w-[18ch]">
-              Three paths to <em className="paths-em">harmony.</em>
+            <h2 id="pillars-title" data-reveal="words" className="t-h2 mt-6 max-w-[17ch] text-balance md:text-[clamp(2.4rem,4.6vw,4.75rem)]">
+              Three Paths. One Purpose. <em className="paths-em">A More Balanced Life.</em>
             </h2>
           </div>
-          <p data-reveal="up" className="max-w-[30ch] text-ink-soft md:col-span-4 md:justify-self-end">
-            Space, number and self — three disciplines, one practice. Begin with the one that calls to you.
+          <p data-reveal="up" className="max-w-[38ch] text-ink-soft md:col-span-4 md:justify-self-end">
+            Every individual, space and life journey is unique. At Vaastava, we offer three complementary approaches to help you understand your surroundings, discover possibilities and move towards a more harmonious life.
           </p>
         </div>
 
@@ -297,9 +300,9 @@ export function Pillars() {
                   <h3 data-rise className="t-h3 mt-4">
                     {title}
                   </h3>
-                  <p data-rise className="mt-4 max-w-[34ch] flex-1 leading-[1.65] text-ink-soft">
-                    {copy}
-                  </p>
+                  <div data-rise className="mt-4 max-w-[36ch] flex-1 space-y-3 leading-[1.6] text-ink-soft">
+                    {copy.map((c) => <p key={c}>{c}</p>)}
+                  </div>
                   <span data-rise className="path-cta mt-8 inline-flex items-center gap-3 self-start whitespace-nowrap rounded-full border px-5 py-2.5 text-sm font-semibold text-terracotta-ink md:justify-self-start">
                     {cta}
                     <span aria-hidden className="path-arrow relative block h-px w-10 bg-current">
@@ -310,6 +313,11 @@ export function Pillars() {
               </li>
             ))}
           </ul>
+        </div>
+
+        <div data-reveal="up" className="mt-14 border-t border-saffron/40 pt-10 text-center md:mt-20">
+          <p className="t-h4">Your Journey Towards Harmony Begins Here.</p>
+          <p className="mt-3 text-ink-soft">Understand yourself. Harmonise your spaces. Enrich your life.</p>
         </div>
       </div>
     </section>
@@ -389,23 +397,32 @@ function ConsultArt() {
 const steps = [
   {
     no: "01",
-    name: "Choose",
-    title: "Choose the consultation that suits your needs.",
-    copy: "Choose the guidance you need. Your consultation fee is shown upfront.",
+    name: "Choose Your Consultation",
+    title: "Select the Guidance You Need.",
+    copy: [
+      "Explore our consultation services and choose the one that best suits your requirements. Whether it is Mahavastu, Numerology or Spiritual Guidance, select your preferred consultation.",
+      "Your consultation fee is clearly displayed before booking.",
+    ],
     Art: ChooseArt,
   },
   {
     no: "02",
-    name: "Register",
-    title: "Register your details and pay securely.",
-    copy: "Share a few details and pay securely through Razorpay. Your information stays confidential.",
+    name: "Register & Book",
+    title: "Share Your Details and Pay Securely.",
+    copy: [
+      "Complete the registration form with the necessary details and make your payment securely through Razorpay.",
+      "Your personal information and consultation details are handled with confidentiality.",
+    ],
     Art: RegisterArt,
   },
   {
     no: "03",
-    name: "Consult",
-    title: "Receive your appointment confirmation.",
-    copy: "Our team calls to confirm a convenient time. Ravi Kushal then guides you through your consultation.",
+    name: "Consult & Receive Guidance",
+    title: "Your Personalised Consultation Begins.",
+    copy: [
+      "Once your booking is received, our team will contact you to coordinate and confirm a convenient appointment.",
+      "Ravi Kushal, Mahavastu Acharya, will personally guide you through your selected consultation with professional attention and personalised recommendations.",
+    ],
     Art: ConsultArt,
   },
 ];
@@ -480,11 +497,11 @@ export function Steps() {
       <div className="shell">
         <Label tone="light">How it works</Label>
         <div className="flex flex-wrap items-end justify-between gap-8">
-          <h2 id="steps-title" data-reveal="words" className="t-h2 mt-6">
-            Simple, from the first <em className="text-champagne">click.</em>
+          <h2 id="steps-title" data-reveal="words" className="t-h2 mt-6 max-w-[18ch] text-balance md:text-[clamp(2.4rem,4.6vw,4.75rem)]">
+            Your Journey to Harmony Starts with <em className="text-champagne">Three Simple Steps.</em>
           </h2>
           <p data-reveal="up" className="max-w-[26rem] text-ivory/75">
-            Three calm steps. Your fee is shown upfront, payment is secured by Razorpay, and a real person calls you back.
+            From choosing your consultation to receiving personalised guidance, we make the entire process simple, transparent and convenient.
           </p>
         </div>
         <ol
@@ -515,12 +532,18 @@ export function Steps() {
               <h3 data-rise className="t-h4 mt-3 max-w-[20ch] md:mt-4">
                 {title}
               </h3>
-              <p data-rise className="mt-3 max-w-[34ch] text-ivory/70 md:mt-4">
-                {copy}
-              </p>
+              <div data-rise className="mt-3 max-w-[36ch] space-y-3 text-ivory/70 md:mt-4">
+                {copy.map((c) => <p key={c}>{c}</p>)}
+              </div>
             </li>
           ))}
         </ol>
+
+        <div data-reveal="up" className="mt-16 border-t border-champagne/30 pt-10 text-center md:mt-20">
+          <p className="t-h4 text-champagne">Simple. Secure. Personalised.</p>
+          <p className="mt-3 font-serif text-lg">Your Space. Your Journey. Your Harmony.</p>
+          <p className="mx-auto mt-3 max-w-[40ch] text-ivory/75">Take the first step towards a more harmonious living and working environment with Vaastava.</p>
+        </div>
       </div>
     </section>
   );

@@ -8,10 +8,10 @@ import { Mark } from "../ui/Mark";
 import { useReducedMotion } from "../../hooks/useMediaQuery";
 
 const areas = [
-  { label: "Homes", Icon: House },
-  { label: "Workspaces", Icon: Building2 },
-  { label: "Commercial", Icon: Store },
-  { label: "Industry", Icon: Factory },
+  { label: "Residential Spaces:", text: "Homes, Apartments, Villas and Residential Projects.", Icon: House },
+  { label: "Workspaces:", text: "Offices, Corporate Spaces and Professional Establishments.", Icon: Building2 },
+  { label: "Commercial Spaces:", text: "Shops, Showrooms, Hotels, Hospitals and Business Properties.", Icon: Store },
+  { label: "Industrial Spaces:", text: "Factories, Manufacturing Units, Warehouses and Large Industrial Projects.", Icon: Factory },
 ];
 
 /** Chakra points on the figure, as % of the 16:9 artwork (crown → root). */
@@ -167,9 +167,10 @@ export function Hero() {
       </div>
 
       {/* Expert identity — upper right */}
-      <p data-hero-in className="absolute right-[var(--gutter)] top-[calc(var(--nav-h)+1rem)] border-l border-saffron pl-4 text-left [text-shadow:0_1px_12px_rgba(0,0,0,.6)] lg:top-[calc(var(--nav-h)+2rem)]">
-        <span className="block text-[1.05rem] font-semibold leading-tight tracking-[0.01em] lg:text-[1.6rem]">Ravi Kushal</span>
-        <span className="block text-[0.8rem] text-ivory/80 lg:text-[0.95rem]">Mahavastu Acharya</span>
+      <p data-hero-in className="absolute right-[var(--gutter)] top-[calc(var(--nav-h)+1rem)] max-w-[min(15rem,45vw)] border-l border-saffron pl-3 text-left [text-shadow:0_1px_12px_rgba(0,0,0,.6)] sm:pl-4 lg:top-[calc(var(--nav-h)+2rem)] lg:max-w-[18rem]">
+        <span className="block font-serif text-[clamp(0.68rem,0.62rem+0.25vw,0.8rem)] tracking-[0.08em] text-ivory/90 lg:text-champagne">Guided by</span>{" "}
+        <span className="mt-1 block whitespace-nowrap text-[clamp(1rem,0.85rem+0.7vw,1.45rem)] font-semibold leading-tight tracking-[0.01em]">Ravi Kushal,</span>{" "}
+        <span className="block text-[clamp(0.75rem,0.7rem+0.2vw,0.9rem)] leading-snug text-ivory/80">Mahavastu Acharya.</span>
       </p>
 
       <div
@@ -178,7 +179,7 @@ export function Hero() {
       >
         <div className="max-w-[40rem]">
           {/* Brand lockup — desktop only; the nav carries the logo on small screens */}
-          <div data-hero-brand className="mb-[clamp(1.5rem,5vh,3.5rem)] hidden w-fit flex-col items-center lg:flex">
+          <div data-hero-brand className="mb-[clamp(1.25rem,3vh,2.25rem)] hidden w-fit flex-col items-center lg:flex [@media(max-height:860px)]:!hidden">
             <Mark className="h-[clamp(2.75rem,7vh,4.25rem)] w-auto" />
             <p className="mt-3 pl-[0.42em] text-[clamp(2rem,4.4vh,2.9rem)] font-extralight uppercase leading-none tracking-[0.42em]">Vaastava</p>
             <p className="mt-2 text-[0.95rem] tracking-[0.04em] text-ivory/85">Mahavastu Vastu Consultant</p>
@@ -186,26 +187,32 @@ export function Hero() {
           </div>
 
           <p data-hero-in className="t-label text-gold-metal mb-3 w-fit lg:hidden">Mahavastu Vastu Consultant</p>
-          <h1 id="hero-title" data-hero-title className="font-serif text-[clamp(2.6rem,8.5vw,3.4rem)] leading-[1.02] tracking-[-0.015em] lg:text-[clamp(3.2rem,min(5vw,8.6vh),5.6rem)]">
-            Spaces in Harmony with <em className="text-gold-metal">Life Energy</em>
+          <h1 id="hero-title" data-hero-title className="max-w-[20ch] text-balance font-serif text-[clamp(1.9rem,6.4vw,2.6rem)] leading-[1.08] tracking-[-0.01em] lg:text-[clamp(2.3rem,min(3.1vw,5.6vh),3.4rem)]">
+            Vaastava – Transforming Spaces Through the Wisdom of <em className="text-gold-metal">Mahavastu</em>
           </h1>
-          <span data-hero-in aria-hidden className="mt-[clamp(1rem,3vh,1.75rem)] block h-0.5 w-16 bg-saffron" />
-          <p data-hero-in className="mt-[clamp(1rem,3vh,1.75rem)] max-w-[24rem] text-[1.05rem] leading-relaxed text-ivory/85 lg:text-[1.15rem]">
-            Mahavastu guidance for homes, workspaces, commercial spaces and industries.
+          <span data-hero-in aria-hidden className="mt-[clamp(0.9rem,2.2vh,1.4rem)] block h-0.5 w-16 bg-saffron" />
+          <p data-hero-in className="mt-[clamp(0.9rem,2.2vh,1.4rem)] max-w-[34rem] text-[0.98rem] leading-relaxed text-ivory/85 lg:text-[1.05rem]">
+            Providing systematic Vastu analysis and practical, non-demolition solutions for Residential, Commercial, Corporate and Industrial Spaces.
           </p>
 
-          <ul data-hero-in className="mt-[clamp(1.5rem,4vh,2.5rem)] grid grid-cols-4 divide-x divide-ivory/15 sm:max-w-[34rem]">
-            {areas.map(({ label, Icon }) => (
-              <li key={label} className="flex flex-col items-center gap-2 px-1 text-center text-[0.72rem] leading-tight text-ivory/85 sm:text-[0.85rem]">
-                <Icon aria-hidden className="size-7 text-gold sm:size-8" strokeWidth={1.1} />
-                {label}
+          <ul data-hero-in className="mt-[clamp(1.25rem,3vh,2rem)] grid gap-x-6 gap-y-4 sm:max-w-[36rem] sm:grid-cols-2">
+            {areas.map(({ label, text, Icon }) => (
+              <li key={label} className="flex gap-3 text-[0.8rem] leading-snug text-ivory/75">
+                <Icon aria-hidden className="mt-0.5 size-6 shrink-0 text-gold" strokeWidth={1.1} />
+                <span>
+                  <span className="block font-semibold text-ivory">{label}</span> {text}
+                </span>
               </li>
             ))}
           </ul>
 
-          <div data-hero-in className="mt-[clamp(1.75rem,5vh,3rem)]">
-            <ButtonLink to="/book" variant="bronze" className="min-h-14 w-full justify-center px-9 text-[1.02rem] sm:w-auto">
-              <span className="text-gold-deep">Book a Consultation</span>
+          <p data-hero-in className="mt-[clamp(1.1rem,2.6vh,1.6rem)] font-serif text-[1rem] tracking-[0.02em] text-gold-metal lg:text-[1.1rem]">
+            Analysis First. Practical Solutions. Harmonious Spaces.
+          </p>
+
+          <div data-hero-in className="mt-[clamp(1.1rem,3vh,2rem)]">
+            <ButtonLink to="/book" variant="bronze" className="min-h-14 w-full justify-center px-6 text-center text-[0.98rem] sm:w-auto sm:px-9 sm:text-[1.02rem]">
+              <span className="text-gold-deep">Book Your Personalised Consultation</span>
             </ButtonLink>
           </div>
         </div>
